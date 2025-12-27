@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="guardian.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Create Your Profile</h2>
+  <p class="helper">
+We’ll guide you step by step to keep you safe.
+</p>
+
+  <p class="subtitle">Step 1 of 4</p>
+  <div class="progress">
+  <div class="bar" id="progressBar"></div>
+</div>
+
+
+  <label class="field-title">Full Name</label>
+  <input placeholder="Enter your full name">
+
+  <label class="field-title">Mobile Number</label>
+  <div class="phone">
+    <span>+91</span>
+    <input type="tel" maxlength="10" placeholder="Mobile Number">
+  </div>
+
+  <label class="field-title">Age</label>
+  <input type="number" placeholder="Your age">
+
+<div class="segmented">
+  <label class="field-title">Gender</label>
+<select class="modern-select">
+  <option value="">Select</option>
+  <option>Female</option>
+  <option>Male</option>
+  <option>Non-Binary</option>
+  
+</select>
+</div>
+<input type="hidden" id="gender">
+
+
+
+
+<button class="primary" onclick="go('step2_contacts.html')">Continue to Finish Setup→</button>
+
+</div>
+
+<script src="guardian.js"></script>
+</body>
+</html>

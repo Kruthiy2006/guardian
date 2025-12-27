@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Emergency Contacts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="guardian.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Emergency Contacts</h2>
+  <p class="helper">
+We’ll guide you step by step to keep you safe.
+</p>
+
+  <p class="subtitle">Step 2 of 4</p>
+
+  <div class="progress">
+  <div class="bar" id="progressBar"></div>
+</div>
+
+  <div class="contact-card">
+    <label class="field-title">Contact Name</label>
+<div class="input-box">
+  <input placeholder="Enter name">
+</div>
+
+<label class="field-title">Relationship</label>
+<select class="modern-select">
+  <option value="">Select</option>
+  <option>Parent</option>
+  <option>Sibling</option>
+  <option>Friend</option>
+  <option>Spouse</option>
+  <option>Other</option>
+</select>
+
+
+<input type="hidden" class="relationship">
+
+
+    <label class="field-title">Phone Number</label>
+    <div class="phone">
+      <span>+91</span>
+      <input type="tel" maxlength="10" placeholder="Phone Number">
+    </div>
+  </div>
+
+  <button class="add-contact">+ Add another contact</button>
+
+  <button onclick="go('step3_safety.html')" class="primary">
+    Continue to Finish Setup→
+  </button>
+</div>
+
+<script src="guardian.js"></script>
+</body>
+</html>

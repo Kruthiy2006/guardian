@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="guardian.css">
+
+<body>
+
+<div class="card">
+  <h2>Safety Settings</h2>
+  <p class="helper">Customize how Guardian protects you.</p>
+
+  <p class="subtitle">Step 3 of 4</p>
+  <div class="progress">
+    <div class="bar" id="progressBar"></div>
+  </div>
+
+  <!-- Address -->
+  <label class="field-title">Home Address</label>
+  <div class="input-box">
+    <input placeholder="Enter your home address">
+  </div>
+
+  <!-- Sensitivity -->
+  <label class="field-title">Sensitivity Level</label>
+  <select class="modern-select">
+    <option>Low – Relaxed</option>
+    <option>Medium – Balanced</option>
+    <option>High – Maximum Safety</option>
+  </select>
+
+  <!-- Radius -->
+  <label class="field-title">Swarm Radius</label>
+  <div class="range-box">
+    <input type="range" min="100" max="2000">
+    <span id="radiusText">Current radius: 100 meters</span>
+  </div>
+
+  <!-- Toggles -->
+  <div class="settings-card">
+    <div class="toggle">
+      <span>Auto SOS</span>
+      <input type="checkbox" checked>
+    </div>
+
+    <div class="toggle">
+      <span>Swarm Alerts</span>
+      <input type="checkbox" checked>
+    </div>
+
+    <div class="toggle">
+      <span>Police Alerts</span>
+      <input type="checkbox" checked>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="summary">
+    <h4>Setup Summary</h4>
+    <p>👤 Profile completed</p>
+    <p>👥 Emergency contacts added</p>
+    <p>🛡 Safety preferences set</p>
+  </div>
+
+  <button class="primary" onclick="go('step4_device.html')">
+    Continue to Finish Setup →
+  </button>
+</div>
+
+<script src="guardian.js"></script>
+</body>

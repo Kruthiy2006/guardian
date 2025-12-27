@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pair Device</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="guardian.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Pair Your Device</h2>
+  <p class="subtitle">Step 4 of 4</p>
+
+  <div class="progress">
+  <div class="bar" id="progressBar"></div>
+</div>
+
+
+  <!-- Bluetooth → SOS Active -->
+  <div class="pair-option bluetooth"
+       onclick="window.location.href='sos_active.html'">
+    <span class="icon">🔵</span>
+    <div>
+      <h4>Bluetooth</h4>
+      <p>Fast & nearby device pairing</p>
+    </div>
+  </div>
+
+  <!-- Wi-Fi → SOS Help -->
+  <div class="pair-option wifi"
+       onclick="window.location.href='sos_help.html'">
+    <span class="icon">📶</span>
+    <div>
+      <h4>Wi-Fi</h4>
+      <p>Connect over the same network</p>
+    </div>
+  </div>
+
+  <p class="skip" onclick="go('dashboard.html')">
+    Skip for now →
+  </p>
+</div>
+
+<script src="guardian.js"></script>
+</body>
+</html>
